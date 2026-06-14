@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2fc48a56c8f60a41baed30a9feb1f56, type: 3}
+  m_Name: CuttingRecipeList
+  m_EditorClassIdentifier: 
+  list:
+  - input: {fileID: 11400000, guid: 77e84e0218a3e074fa7e61861a20138f, type: 2}
+    output: {fileID: 11400000, guid: 8eefb25b5a93b02429f6bdf22113c09d, type: 2}
+    cuttingCountMax: 3
+  - input: {fileID: 11400000, guid: 81870bdca4db6524c9adc48b136ddb13, type: 2}
+    output: {fileID: 11400000, guid: e3bc35dd77a3647488c3e6c8ca9741ab, type: 2}
+    cuttingCountMax: 4
+  - input: {fileID: 11400000, guid: d06f8a0c40632394097a05158e87f0e1, type: 2}
+    output: {fileID: 11400000, guid: db5522b0b21966c48ba84cfd0316fc74, type: 2}
+    cuttingCountMax: 5

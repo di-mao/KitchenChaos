@@ -1,0 +1,20 @@
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.UI;
+
+public class KitchenObjectIconUI : MonoBehaviour
+{
+    [SerializeField] private Image iconImage;
+
+    public void Show(Sprite sprite)
+    {
+        iconImage.sprite = sprite;
+        gameObject.SetActive(true);
+    }
+
+    public void Hide()
+    {
+        gameObject.SetActive(false);
+    }
+}
