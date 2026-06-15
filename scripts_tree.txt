@@ -1,0 +1,61 @@
+﻿├── KitchenObject/
+│   ├── KitchenObject.cs
+│   ├── PlateCompleteVisual.cs
+│   ├── PlateKitchenObject.cs
+├── KitchenObjectHolder/
+│   ├── Counter/
+│   │   ├── BaseCounter.cs
+│   │   ├── ClearCounter.cs
+│   │   ├── ContainerCounter.cs
+│   │   ├── ContainerCounterVisual.cs
+│   │   ├── CuttingCounter.cs
+│   │   ├── CuttingCounterVisual.cs
+│   │   ├── DeliveryCounter.cs
+│   │   ├── PlatesCounter.cs
+│   │   ├── StoveCounter.cs
+│   │   ├── StoveCounterVisual.cs
+│   │   ├── TrashCounter.cs
+│   ├── KitchenObjectHolder.cs
+│   ├── Player.cs
+├── Manager/
+│   ├── GameManager.cs
+│   ├── MusicManager.cs
+│   ├── OrderManager.cs
+│   ├── SoundManager.cs
+├── Player/
+│   ├── FollowPlayer.cs
+│   ├── PlayerAnimator.cs
+│   ├── PlayerSound.cs
+├── SO/
+│   ├── AudioClipRefsSO.cs
+│   ├── CuttingRecipeListSO.cs
+│   ├── FryingRecipeListSO.cs
+│   ├── KitchenObjectSO.cs
+│   ├── RecipeSO.cs
+│   ├── RecipeSOListSO.cs
+├── UI/
+│   ├── 0-GameMenuSceneUI/
+│   │   ├── GameMenuUI.cs
+│   │   ├── LoadingUI.cs
+│   ├── 1-LoadingSceneUI/
+│   │   ├── LoadBack.cs
+│   ├── 2-GameSceneUI/
+│   │   ├── ScreenSpaceUI/
+│   │   │   ├── OrderListUI/
+│   │   │   │   ├── OrderListUI.cs
+│   │   │   │   ├── RecipeUI.cs
+│   │   │   ├── CountDownUI.cs
+│   │   │   ├── GameClockUI.cs
+│   │   │   ├── GameOverUI.cs
+│   │   │   ├── GamePauseUI.cs
+│   │   │   ├── SettingsUI.cs
+│   │   ├── WorldSpaceUI/
+│   │   │   ├── DeliveryResultUI.cs
+│   │   │   ├── KitchenObjectGridUI.cs
+│   │   │   ├── KitchenObjectIconUI.cs
+│   │   │   ├── LookAtCamera.cs
+│   │   │   ├── ProgressBarUI.cs
+│   │   │   ├── WarningControl.cs
+├── ClearStaticData.cs
+├── GameInput.cs
+├── SceneLoader.cs

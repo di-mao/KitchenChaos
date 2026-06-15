@@ -598,7 +598,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   holderPoint: {fileID: 8316319548419506746}
-  kitchenObject: {fileID: 0}
   highlightCounter: {fileID: 6011266870979118611}
   cuttingRecipeList: {fileID: 11400000, guid: 991405af8d132874981b0970a2fe2159, type: 2}
   progressBarUI: {fileID: 8779862367948878697}
